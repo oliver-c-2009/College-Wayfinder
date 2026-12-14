@@ -7,8 +7,6 @@ const category = "Social";
 const Tags = ["Student Discount", "Budget-Friendly", "Halal/Vegan Options", "Free Wi-Fi", "Quiet Zone"]
 const key = import.meta.env.VITE_MAPTILER_API_KEY;
 
-var TescoImage = '<img src="https://lh3.googleusercontent.com/grass-cs/AABkmLcaNjfd60kIBmHoQHsY_iEbFHJV_rxtC-n4HomLMmbvSF-d5JJnSP_4xZ1YZ8LRzELejVl4OG-iS6Tzuu7PI6IXQRWihPhD157FBUVKDf0ptQwh03kHIYlwPZKDaAH0j9vuJu6AP6Wzdtlh=w408-h544-k-no" height="200px" width="200px"/>';
-
 function init() {
   const container = document.getElementById('app');
 
@@ -27,13 +25,16 @@ function init() {
     }).addTo(map);
   }
 
+
   if (category === "Social") {
-    const marker = L.marker([51.45720645686663, -2.5912947332688723]).addTo(map);
-    marker.bindPopup(`
+    var TescoImage = '<img src="https://lh3.googleusercontent.com/grass-cs/AABkmLcaNjfd60kIBmHoQHsY_iEbFHJV_rxtC-n4HomLMmbvSF-d5JJnSP_4xZ1YZ8LRzELejVl4OG-iS6Tzuu7PI6IXQRWihPhD157FBUVKDf0ptQwh03kHIYlwPZKDaAH0j9vuJu6AP6Wzdtlh=w408-h544-k-no" height="200px" width="200px"/>';
+    const TescoMarker = L.marker([51.45720645686663, -2.5912947332688723]).addTo(map);
+    TescoMarker.bindPopup(`
       ` + TescoImage + `<br>
       <a href='https://www.tesco.com/store-locator/bristol/90-98-broadmead?sc_cmp=ref*yg*stc*2129&utm_source=yext_google&utm_campaign=local_Express_England&utm_medium=organic'>Tesco Express</a></br>
       <br>
-      Opening / Closing Hours<br>
+      Monday To Saturday 6am – 11pm<br>
+      Sunday, 11am – 5pm<br>
       <br>
       <a href='https://www.google.com/maps/dir/?api=1&destination=51.45720645686663,-2.5912947332688723&travelmode=walking'>Get Walking Directions</a></br>
     `).openPopup();
