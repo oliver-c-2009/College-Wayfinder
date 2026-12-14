@@ -47,3 +47,6 @@ init();
 // https://leafletjs.com/examples/custom-icons/
 // https://www.raymondcamden.com/2024/10/09/custom-markers-with-leaflet 
 // https://leafletjs.com/examples/quick-start/  
+// https://rstudio.github.io/leaflet/articles/popups.html
+// https://gis.stackexchange.com/questions/265319/leaflet-popup-insert-image 
+// 
